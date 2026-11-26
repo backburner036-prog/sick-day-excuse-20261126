@@ -26,6 +26,8 @@ mediation *with the plant* is the laugh, not decoration.
 140 characters, under the 200 cap.
 """
 
+# Premis: tanaman mengadu ke HR soal jadwal penyiraman — birokrasi kantor yang absurd tapi setengah bisa dipercaya.
+# Batas: entri 140 karakter, di bawah cap 200 karakter bounty — jangan tambah kata lagi.
 from pathlib import Path
 
 TEXT = "Can't come in \u2014 my houseplant finally filed a complaint about the watering schedule, and HR says I have to attend mediation. With the plant."
